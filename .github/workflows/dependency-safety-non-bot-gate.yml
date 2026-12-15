@@ -15,4 +15,4 @@ jobs:
   gate:
     permissions:
       statuses: write
-    uses: j7an/shared-workflows/.github/workflows/dependency-safety-non-bot-gate.yml@6050ff0bcc48b3b6b687600d040ee85fe63c07c1 # v4.13.0
+    uses: j7an/shared-workflows/.github/workflows/dependency-safety-non-bot-gate.yml@e9e8d55c8c556322b22c330fec2d974a0f17c04e # v4.13.1
