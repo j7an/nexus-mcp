@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   tag:
-    uses: j7an/shared-workflows/.github/workflows/tag-release.yml@e9e8d55c8c556322b22c330fec2d974a0f17c04e # v4.13.1
+    uses: j7an/shared-workflows/.github/workflows/tag-release.yml@7afaae3b83a22117b1e688f3d583cf264695a448 # v4.13.2
     with:
       bump: ${{ inputs.bump }}
       tag-prefix: "v"

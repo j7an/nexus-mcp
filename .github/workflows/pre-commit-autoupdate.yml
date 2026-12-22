@@ -16,6 +16,6 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: j7an/shared-workflows/.github/workflows/pre-commit-autoupdate.yml@e9e8d55c8c556322b22c330fec2d974a0f17c04e # v4.13.1
+    uses: j7an/shared-workflows/.github/workflows/pre-commit-autoupdate.yml@7afaae3b83a22117b1e688f3d583cf264695a448 # v4.13.2
     secrets:
       RELEASE_BOT_PRIVATE_KEY: ${{ secrets.RELEASE_BOT_PRIVATE_KEY }}

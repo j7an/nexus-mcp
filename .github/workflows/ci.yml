@@ -68,7 +68,7 @@ jobs:
       - name: Run tests with coverage
         run: uv run pytest --cov=nexus_mcp --cov-report=term-missing --cov-report=xml
       - name: Check diff coverage
-        uses: j7an/shared-workflows/actions/coverage@e9e8d55c8c556322b22c330fec2d974a0f17c04e # v4.13.1
+        uses: j7an/shared-workflows/actions/coverage@7afaae3b83a22117b1e688f3d583cf264695a448 # v4.13.2
         with:
           report-path: coverage.xml
           diff-cover-path: ${{ github.workspace }}/.venv/bin/diff-cover

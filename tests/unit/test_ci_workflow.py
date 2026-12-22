@@ -36,3 +36,17 @@ def test_test_matrix_does_not_measure_coverage() -> None:
 
     assert "--cov" not in job
     assert "shared-workflows/actions/coverage" not in job
+
+
+def test_shared_workflows_pins_agree() -> None:
+    pins = [
+        pin
+        for path in (ROOT / ".github").rglob("*.yml")
+        for pin in re.findall(
+            r"j7an/shared-workflows/[^@\s]+@(.+)", path.read_text(encoding="utf-8")
+        )
+    ]
+
+    assert pins
+    assert len(set(pins)) == 1, f"shared-workflows pins differ: {sorted(set(pins))}"
+    assert re.fullmatch(r"[0-9a-f]{40} # v\d+\.\d+\.\d+", pins[0])
