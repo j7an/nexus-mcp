@@ -1,7 +1,7 @@
 name: Dependency Safety Non-Bot Gate
 
 on:
-  pull_request_target: # zizmor: ignore[dangerous-triggers] status-only path; never checks out or runs PR code
+  pull_request:
     types: [opened, synchronize, reopened]
     branches: [main]
 
